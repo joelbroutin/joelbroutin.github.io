@@ -4,7 +4,7 @@ Welcome to the repository for my online portfolio, built to present my
 background, my technical development skills, and my analytical,
 cross-disciplinary approach.
 
-🔗 **Live site:** [(https://joelbroutin.fr)][(https://joelbroutin.fr)]
+🔗 **Site en ligne :** [joelbroutin.fr](https://joelbroutin.fr)
 
 ---
 
