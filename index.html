@@ -223,7 +223,7 @@
           <p class="sub">Boutique en ligne</p>
           <div class="prose"><p>Boutique e-commerce complète pour une brûlerie de café : catalogue filtrable, fiches produits, panier avec quantités, frais de port et seuil de livraison offerte, puis tunnel de commande et paiement. Thème clair/sombre, pensée pour le mobile, panier conservé d'une visite à l'autre.</p><p>Réalisée en JavaScript natif, sans aucune dépendance : elle se publie telle quelle. Pour la partie paiement sécurisée côté serveur, voir le projet <a href="https://github.com/joelbroutin/guichet" rel="noopener" target="_blank">Guichet</a>.</p></div>
           <ul class="techs" aria-label="Technologies"><li>JavaScript</li><li>HTML / CSS</li><li>Panier &amp; commande</li><li>Responsive</li><li>localStorage</li></ul>
-          <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/brulerie-du-phare" target="_blank" rel="noopener">Code source</a></div>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/brulerie-du-phare/" target="_blank" rel="noopener">Voir la boutique</a><a class="link-arrow" href="https://github.com/joelbroutin/brulerie-du-phare" target="_blank" rel="noopener">Code source</a></div>
         </article>
         <article class="mini">
           
@@ -232,7 +232,15 @@
           <p class="sub">Cahier de marque</p>
           <div class="prose"><p>Identité complète pour une marque fictive de fleur de sel de la Côte d'Opale : logo et sa construction, palette avec codes HEX, RVB et CMJN, typographies, règles d'usage et mises en situation (carte de visite, étiquette, icône d'appli).</p><p>L'emblème de couverture est dessiné en direct : ses lignes de houle bougent au passage de la souris et suivent un curseur gradué sur l'échelle de Beaufort.</p></div>
           <ul class="techs" aria-label="Technologies"><li>Logo SVG</li><li>Charte graphique</li><li>Canvas</li><li>HTML / CSS</li></ul>
-          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/maison-ecume/" target="_blank" rel="noopener">Voir le site</a></div>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/maison-ecume/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/maison-ecume" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <p class="kind">Design &amp; impression</p>
+          <h3>Tee Lab</h3>
+          <p class="sub">Studio de visuels pour tee-shirts</p>
+          <div class="prose"><p>Un petit studio en ligne pour créer des visuels de tee-shirt originaux : dix styles (badge rond, soleil rétro, trame halftone, varsity…), sept polices, neuf palettes d'encre et un bouton « Surprise » pour tirer une nouvelle variante.</p><p>Aperçu sur une maquette vectorielle, puis export prêt pour l'imprimeur : PNG 300 DPI en 30 × 40 cm, SVG aux vraies dimensions et maquette à envoyer au client. Tout le réglage tient dans le lien, sans aucune dépendance.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>JavaScript</li><li>Canvas &amp; SVG</li><li>Export 300 DPI</li><li>HTML / CSS</li></ul>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/tee-lab/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/tee-lab" target="_blank" rel="noopener">Code source</a></div>
         </article>
         <article class="mini">
           <figure class="shot shot-small"><img src="https://raw.githubusercontent.com/joelbroutin/devshelf/master/screenshot.png" alt="Capture d&#x27;écran de DevShelf" loading="lazy"></figure>
@@ -242,6 +250,42 @@
           <div class="prose"><p>Application pour centraliser et retrouver des ressources techniques. Moteur de recherche et d'analyse de texte écrit en Rust, appelé depuis une API Python (FastAPI), base SQLite et interface React.</p></div>
           <ul class="techs" aria-label="Technologies"><li>Rust</li><li>Python / FastAPI</li><li>React</li><li>SQLite</li></ul>
           <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/devshelf" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+      </div>
+
+      <h3 class="group">Sciences et projets personnels</h3>
+      <div class="mini-grid">
+        <article class="mini">
+          <p class="kind">Astronomie</p>
+          <h3>Carte galactique</h3>
+          <p class="sub">25 000 étoiles réelles en 3D</p>
+          <div class="prose"><p>Une carte 3D interactive des étoiles voisines du Soleil, placées à leurs vraies positions d'après le catalogue HYG (Hipparcos, Yale, Gliese) : distance, magnitude et type spectral pour chacune.</p><p>Les 88 constellations officielles sont tracées entre les vraies étoiles, et une vue d'ensemble montre les bras spiraux de la Voie lactée d'après des mesures publiées. Le traitement des données est couvert par des tests.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>Three.js</li><li>Python</li><li>Données astronomiques</li><li>Tests</li></ul>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/galactic-map/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/galactic-map" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <p class="kind">Astronomie</p>
+          <h3>Recherche d'exoplanètes</h3>
+          <p class="sub">Candidats de transit TESS</p>
+          <div class="prose"><p>Un programme analyse chaque jour les courbes de lumière du télescope spatial TESS à la recherche de baisses d'éclat régulières, signe possible d'une planète qui passe devant son étoile.</p><p>Chaque signal intéressant est vérifié à l'œil (étoile double, étoile variable ou vrai candidat) et publié sur ce journal de bord, régénéré automatiquement.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>Python</li><li>GitHub Actions</li><li>Astropy / Lightkurve</li><li>Site statique</li></ul>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/exoplanets-site/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/exoplanets" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <p class="kind">Chimie médicinale</p>
+          <h3>glb1chap</h3>
+          <p class="sub">Recherche de molécules candidates</p>
+          <div class="prose"><p>Un programme qui invente et trie chaque jour des molécules candidates pour stabiliser l'enzyme GLB1, en cause dans deux maladies rares (gangliosidose GM1 et maladie de Morquio B), sur le modèle d'un médicament qui existe déjà pour la maladie de Fabry.</p><p>Calcul des propriétés, filtres de toxicité, vérification de nouveauté sur PubChem et visualisation 3D de chaque molécule. Il s'agit d'un criblage informatique exploratoire, pas d'un résultat de laboratoire.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>Python</li><li>RDKit</li><li>GitHub Actions</li><li>3Dmol.js</li></ul>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/glb1chap/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/glb1chap" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <p class="kind">Calcul d'ingénierie</p>
+          <h3>Habitat souterrain</h3>
+          <p class="sub">Calculateur de dimensionnement</p>
+          <div class="prose"><p>On indique la profondeur, le nombre d'occupants et la nature de la roche, et l'outil dimensionne un habitat souterrain autonome : contraintes dans la roche, oxygène et ventilation, eau et surface de culture, énergie, autonomie du refuge et budget.</p><p>Les formules sont codées et testées sur un cas de référence, avec des alertes quand un paramètre sort des valeurs réalistes. Des ordres de grandeur, pas une étude certifiée.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>Python</li><li>JavaScript</li><li>Tests</li><li>Calcul scientifique</li></ul>
+          <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/deep-habitat-sizing/" target="_blank" rel="noopener">Ouvrir le calculateur</a><a class="link-arrow" href="https://github.com/joelbroutin/deep-habitat-sizing" target="_blank" rel="noopener">Code source</a></div>
         </article>
         <article class="mini">
           <figure class="shot shot-small"><img src="https://raw.githubusercontent.com/joelbroutin/cern-dimuon-analysis/main/figures/dimuon_spectrum.png" alt="Spectre de masse des dimuons" loading="lazy"></figure>
