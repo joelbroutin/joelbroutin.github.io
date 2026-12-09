@@ -212,3 +212,13 @@ p { margin: 0; }
 .m-main { grid-column: 1 / -1; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
 .m-a, .m-b { aspect-ratio: 16 / 9; }
 .m-a img, .m-b img { object-position: 50% 30%; }
+
+/* Liste « Et aussi » */
+.more { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.more li { border-bottom: 1px solid var(--rule); }
+.more a { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) auto; gap: 8px 32px; align-items: baseline; padding: 18px 0; text-decoration: none; color: var(--body); }
+.more strong { color: var(--ink); font-weight: 700; }
+.more span { font-size: 16px; }
+.more em { font-style: normal; font-weight: 700; font-size: 14px; color: var(--accent); white-space: nowrap; }
+.more a:hover strong { color: var(--accent); }
+@media (max-width: 760px) { .more a { grid-template-columns: 1fr; gap: 4px; } }

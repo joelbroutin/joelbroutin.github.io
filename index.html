@@ -182,7 +182,18 @@
           <div class="actions"><a class="btn btn-small" href="https://pointure.joelbroutin.fr" target="_blank" rel="noopener">Tester l&#x27;outil</a><a class="link-arrow" href="https://github.com/joelbroutin/pointure" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="atelier">
+      <article class="case" id="poincon">
+        <figure class="shot"><a href="Images/poincon.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="Images/poincon.jpg" alt="Poinçon : tableau de bord d&#x27;une marque, vérifications par jour, pays et alertes de codes recopiés" loading="lazy"></a></figure>
+        <div class="case-body">
+          <p class="kind">Anti-contrefaçon pour les marques</p>
+          <h3>Poinçon</h3>
+          <p class="sub">Prouver qu&#x27;un produit est authentique</p>
+          <div class="prose"><p>Plateforme pour les marques et les artisans : chaque produit reçoit un code QR signé cryptographiquement, imprimé sur une planche d'étiquettes. Le client le scanne et voit tout de suite si le produit est authentique, déjà vérifié ou suspect. Quand un même code est scanné par trop de personnes dans plusieurs pays, la marque reçoit une alerte de clonage.</p><p>Le tableau de bord suit les vérifications par jour et par pays, la veille des annonces suspectes et une page de vérification photo qui montre au client les détails d'un vrai produit. Signature Ed25519, comptes sécurisés et base de données chez Cloudflare.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>TypeScript</li><li>Cryptographie Ed25519</li><li>Cloudflare Workers</li><li>SQL (D1)</li><li>PDF &amp; QR codes</li><li>Tests</li></ul>
+          <div class="actions"><a class="btn btn-small" href="#contact">Démo sur demande</a></div>
+        </div>
+      </article>
+      <article class="case flip" id="atelier">
         <figure class="shot"><a href="https://atelier.broutinjoelalain.workers.dev" target="_blank" rel="noopener" tabindex="-1"><img src="Images/atelier.jpg" alt="Atelier : configurateur de tee-shirt personnalisé avec aperçu réaliste" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">E-commerce, Shopify</p>
@@ -193,7 +204,7 @@
           <div class="actions"><a class="btn btn-small" href="https://atelier.broutinjoelalain.workers.dev" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/atelier" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="philatlas">
+      <article class="case" id="philatlas">
         <figure class="shot"><a href="https://philatlas.broutinjoelalain.workers.dev" target="_blank" rel="noopener" tabindex="-1"><img src="Images/philatlas.jpg" alt="Philatlas : globe 3D des lieux de la philatélie dans le monde" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Cartographie 3D</p>
@@ -204,7 +215,7 @@
           <div class="actions"><a class="btn btn-small" href="https://philatlas.broutinjoelalain.workers.dev" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/philatlas" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="fournil">
+      <article class="case flip" id="fournil">
         <figure class="shot"><a href="https://fournil.broutinjoelalain.workers.dev" target="_blank" rel="noopener" tabindex="-1"><img src="Images/fournil.jpg" alt="Fournil : tableau de bord des marges d&#x27;une boulangerie-pâtisserie" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Application métier</p>
@@ -215,7 +226,7 @@
           <div class="actions"><a class="btn btn-small" href="https://fournil.broutinjoelalain.workers.dev" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/fournil" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="equilibre">
+      <article class="case" id="equilibre">
         <figure class="shot"><a href="https://joelbroutin.fr/equilibre-ganache/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/equilibre.jpg" alt="Équilibre : recette de ganache, score d&#x27;équilibre et jauges de composition" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Application web</p>
@@ -254,6 +265,33 @@
           <div class="prose"><p>Un petit studio en ligne pour créer des visuels de tee-shirt originaux : dix styles (badge rond, soleil rétro, trame halftone, varsity…), sept polices, neuf palettes d'encre et un bouton « Surprise » pour tirer une nouvelle variante.</p><p>Aperçu sur une maquette vectorielle, puis export prêt pour l'imprimeur : PNG 300 DPI en 30 × 40 cm, SVG aux vraies dimensions et maquette à envoyer au client. Tout le réglage tient dans le lien, sans aucune dépendance.</p></div>
           <ul class="techs" aria-label="Technologies"><li>JavaScript</li><li>Canvas &amp; SVG</li><li>Export 300 DPI</li><li>HTML / CSS</li></ul>
           <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/tee-lab/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/tee-lab" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <figure class="shot shot-small"><a href="https://github.com/joelbroutin/guichet" target="_blank" rel="noopener" tabindex="-1"><img src="Images/guichet.jpg" alt="Guichet : trois offres avec le choix de la passerelle de paiement" loading="lazy" width="1600" height="900"></a></figure>
+          <p class="kind">Paiement en ligne</p>
+          <h3>Guichet</h3>
+          <p class="sub">Stripe, PayPal et Mollie au même guichet</p>
+          <div class="prose"><p>Démonstration d'intégration de paiements en PHP, sans framework ni dépendance : Stripe, PayPal et Mollie passent par la même interface côté serveur, et un mode démo permet de tester tout le parcours sans compte.</p><p>Le prix est fixé par le site et non par le navigateur, le paiement n'est validé qu'après confirmation signée de la passerelle, et chaque événement n'est traité qu'une seule fois.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>PHP 8</li><li>Stripe</li><li>PayPal</li><li>Mollie</li><li>Webhooks signés</li></ul>
+          <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/guichet" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <figure class="shot shot-small"><a href="https://github.com/joelbroutin/presse" target="_blank" rel="noopener" tabindex="-1"><img src="Images/presse.jpg" alt="Presse : générateur de gabarits de sites PHP" loading="lazy" width="1600" height="900"></a></figure>
+          <p class="kind">Générateur de sites</p>
+          <h3>Presse</h3>
+          <p class="sub">Des sites PHP prêts à déployer</p>
+          <div class="prose"><p>On choisit un métier (atelier, restaurant, chambre d'hôtes, cabinet, boutique…), on compose le site avec son nom, son style et ses blocs, on le prévisualise sur ordinateur, tablette et téléphone, puis on exporte un dossier PHP prêt à mettre en ligne.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>TypeScript</li><li>PHP</li><li>Moteur de gabarits</li><li>Tests</li></ul>
+          <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/presse" target="_blank" rel="noopener">Code source</a></div>
+        </article>
+        <article class="mini">
+          <figure class="shot shot-small"><a href="https://github.com/joelbroutin/lignee-jardin" target="_blank" rel="noopener" tabindex="-1"><img src="Images/lignee-jardin.jpg" alt="Lignée Jardin : plan du jardin avec les planches, la serre et un pommier" loading="lazy" width="1600" height="900"></a></figure>
+          <p class="kind">Application mobile</p>
+          <h3>Lignée Jardin</h3>
+          <p class="sub">Le carnet de bord du potager</p>
+          <div class="prose"><p>Chaque planche, chaque plante et chaque apport suivis, avec un plan du jardin à l'échelle, les tâches de la semaine, et des conseils d'arrosage et d'engrais chiffrés qui disent honnêtement leur marge d'erreur.</p><p>Fonctionne hors ligne, sans compte ni serveur : les données restent sur le téléphone. Installable comme appli web ou en APK Android, en français et en anglais.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>PWA hors ligne</li><li>Android (Capacitor)</li><li>IndexedDB</li></ul>
+          <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/lignee-jardin" target="_blank" rel="noopener">Code source</a></div>
         </article>
         <article class="mini">
           <figure class="shot shot-small"><img src="https://raw.githubusercontent.com/joelbroutin/devshelf/master/screenshot.png" alt="Capture d&#x27;écran de DevShelf" loading="lazy"></figure>
@@ -314,6 +352,18 @@
           <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/cern-dimuon-analysis" target="_blank" rel="noopener">Code source</a></div>
         </article>
       </div>
+
+      <h3 class="group">Et aussi</h3>
+      <ul class="more">
+        <li><a href="https://maquette-360.broutinjoelalain.workers.dev" target="_blank" rel="noopener"><strong>Maquette d'appli électroménager</strong><span>Appli client cliquable : ses appareils en 360°, ajout par numéro de série et détection des doublons.</span><em>Voir la maquette</em></a></li>
+        <li><a href="https://github.com/joelbroutin/vaultlocal" target="_blank" rel="noopener"><strong>VaultLocal</strong><span>Coffre de fichiers chiffrés (AES-256-GCM) et recherche locale en langage naturel, sans cloud.</span><em>Code source</em></a></li>
+        <li><a href="https://github.com/joelbroutin/muon-detector" target="_blank" rel="noopener"><strong>Détecteur de muons</strong><span>Détecteur de rayons cosmiques à deux voies en coïncidence sur STM32, avec correction barométrique.</span><em>Code source</em></a></li>
+        <li><a href="https://github.com/joelbroutin/nano-drone" target="_blank" rel="noopener"><strong>Nano-drone anti-collision</strong><span>Évitement d'obstacles par capteurs laser dans cinq directions, simulé en Python puis porté en C sur STM32.</span><em>Code source</em></a></li>
+        <li><a href="https://github.com/joelbroutin/ballon-sonde" target="_blank" rel="noopener"><strong>Ballon-sonde</strong><span>Charge utile stratosphérique : température, pression, humidité et GPS transmis en direct par LoRa.</span><em>Code source</em></a></li>
+        <li><a href="https://github.com/joelbroutin/modeeg-rebuild" target="_blank" rel="noopener"><strong>ModEEG</strong><span>Reconstruction documentée d'un électroencéphalographe open source (OpenEEG).</span><em>Code source</em></a></li>
+        <li><a href="https://github.com/joelbroutin/riemann-siegel-pipeline" target="_blank" rel="noopener"><strong>Zéros de la fonction zêta</strong><span>Vérification numérique reproductible des zéros de Riemann, avec validation croisée.</span><em>Code source</em></a></li>
+        <li><a href="https://github.com/joelbroutin/sha256-reduced-cryptanalysis" target="_blank" rel="noopener"><strong>SHA-256 en rounds réduits</strong><span>Outils d'étude de SHA-256 affaibli : analyse différentielle et recherche par solveur SAT.</span><em>Code source</em></a></li>
+      </ul>
     </section>
 
     <section id="outils" class="section wrap">
