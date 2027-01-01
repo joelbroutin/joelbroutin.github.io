@@ -136,6 +136,18 @@
         </div>
       </article>
 
+      <article class="case" id="execution-pancakeswap">
+        <figure class="shot"><img src="Images/execution.jpg" alt="Schéma : le bot du client appelle mon module, qui envoie les ordres au routeur PancakeSwap v2 sur la BNB Chain" loading="lazy"></figure>
+        <div class="case-body">
+          <p class="kind">Blockchain, client</p>
+          <h3>Module d&#x27;exécution PancakeSwap</h3>
+          <p class="sub">De la simulation aux vrais ordres</p>
+          <div class="prose"><p>Un client avait un bot de trading qui fonctionnait en simulation sur la BNB Chain. Il lui manquait la partie qui passe réellement les ordres. J&#x27;ai écrit ce module dans un fichier séparé, appelé par son bot, sans toucher à sa stratégie : achats et reventes sur le routeur officiel de PancakeSwap v2, signés et confirmés sur la chaîne.</p><p>Avant le paiement, j&#x27;ai montré un achat et une revente réels au client, qui a relu et validé le code. Mission livrée en une journée et notée 5/5. Le code appartient au client ; ma démonstration publique Gâchette montre le même savoir-faire.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>Python</li><li>web3.py</li><li>BNB Chain</li><li>PancakeSwap v2</li><li>Transactions signées</li></ul>
+          <div class="actions"><a class="btn btn-small" href="#gachette">Voir la démo Gâchette</a></div>
+        </div>
+      </article>
+
       <h3 class="group">Mes logiciels et démonstrations</h3>
       
       <article class="case" id="classeur">
@@ -204,7 +216,18 @@
           <div class="actions"><a class="btn btn-small" href="https://vigie.broutinjoelalain.workers.dev/?demo" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/vigie" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="pointure">
+      <article class="case" id="gachette">
+        <figure class="shot"><a href="https://github.com/joelbroutin/gachette" target="_blank" rel="noopener" tabindex="-1"><img src="Images/gachette.jpg" alt="Gâchette dans un terminal : un jeton piège détecté et refusé, puis un achat réussi avec son minimum garanti" loading="lazy"></a></figure>
+        <div class="case-body">
+          <p class="kind">Blockchain, démonstration</p>
+          <h3>Gâchette</h3>
+          <p class="sub">Passer des ordres sur PancakeSwap sans tomber dans les pièges</p>
+          <div class="prose"><p>Un moteur d&#x27;exécution pour la BNB Chain. Avant chaque achat, il simule un achat puis une revente sur le vrai routeur, gratuitement et sans rien envoyer : il repère les jetons dont la revente est bloquée et mesure les taxes réelles. Un piège est refusé sans dépenser un seul BNB.</p><p>Garde-fous (montant maximum, plafond journalier, impact sur le prix, arrêt d&#x27;urgence), transactions relancées automatiquement si elles restent bloquées, bascule entre plusieurs nœuds, achat à l&#x27;ouverture d&#x27;une paire, stop suiveur et journal de chaque ordre. 37 tests de bout en bout sur une blockchain locale avec les vrais contrats.</p></div>
+          <ul class="techs" aria-label="Technologies"><li>Python</li><li>web3.py</li><li>Solidity</li><li>BNB Chain</li><li>PancakeSwap v2</li><li>Tests (anvil)</li></ul>
+          <div class="actions"><a class="btn btn-small" href="https://github.com/joelbroutin/gachette" target="_blank" rel="noopener">Code source</a></div>
+        </div>
+      </article>
+      <article class="case flip" id="pointure">
         <figure class="shot"><a href="https://pointure.joelbroutin.fr" target="_blank" rel="noopener" tabindex="-1"><img src="Images/pointure.jpg" alt="Pointure : page d&#x27;accueil, étiquette de basket annotée (tailles, référence, code-barres, dates)" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Intelligence artificielle, anti-contrefaçon</p>
@@ -215,7 +238,7 @@
           <div class="actions"><a class="btn btn-small" href="https://pointure.joelbroutin.fr" target="_blank" rel="noopener">Tester l&#x27;outil</a><a class="link-arrow" href="https://github.com/joelbroutin/pointure" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="poincon">
+      <article class="case" id="poincon">
         <figure class="shot"><a href="Images/poincon.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="Images/poincon.jpg" alt="Poinçon : tableau de bord d&#x27;une marque, vérifications par jour, pays et alertes de codes recopiés" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Anti-contrefaçon pour les marques</p>
@@ -226,7 +249,7 @@
           <div class="actions"><a class="btn btn-small" href="#contact">Démo sur demande</a></div>
         </div>
       </article>
-      <article class="case" id="atelier">
+      <article class="case flip" id="atelier">
         <figure class="shot"><a href="https://atelier.broutinjoelalain.workers.dev" target="_blank" rel="noopener" tabindex="-1"><img src="Images/atelier.jpg" alt="Atelier : configurateur de tee-shirt personnalisé avec aperçu réaliste" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">E-commerce, Shopify</p>
@@ -237,7 +260,7 @@
           <div class="actions"><a class="btn btn-small" href="https://atelier.broutinjoelalain.workers.dev" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/atelier" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="philatlas">
+      <article class="case" id="philatlas">
         <figure class="shot"><a href="https://philatlas.broutinjoelalain.workers.dev" target="_blank" rel="noopener" tabindex="-1"><img src="Images/philatlas.jpg" alt="Philatlas : globe 3D des lieux de la philatélie dans le monde" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Cartographie 3D</p>
@@ -248,7 +271,7 @@
           <div class="actions"><a class="btn btn-small" href="https://philatlas.broutinjoelalain.workers.dev" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/philatlas" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="fournil">
+      <article class="case flip" id="fournil">
         <figure class="shot"><a href="https://fournil.broutinjoelalain.workers.dev" target="_blank" rel="noopener" tabindex="-1"><img src="Images/fournil.jpg" alt="Fournil : tableau de bord des marges d&#x27;une boulangerie-pâtisserie" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Application métier</p>
@@ -259,7 +282,7 @@
           <div class="actions"><a class="btn btn-small" href="https://fournil.broutinjoelalain.workers.dev" target="_blank" rel="noopener">Tester la démo</a><a class="link-arrow" href="https://github.com/joelbroutin/fournil" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="equilibre">
+      <article class="case" id="equilibre">
         <figure class="shot"><a href="https://joelbroutin.fr/equilibre-ganache/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/equilibre.jpg" alt="Équilibre : recette de ganache, score d&#x27;équilibre et jauges de composition" loading="lazy"></a></figure>
         <div class="case-body">
           <p class="kind">Application web</p>
@@ -271,7 +294,7 @@
         </div>
       </article>
 
-      <article class="case" id="recettes">
+      <article class="case flip" id="recettes">
         <figure class="shot"><a href="https://joelbroutin.fr/recettes/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/recettes.jpg" alt="Mes Recettes : recherche, filtres par rubrique et fiches de pains" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
           <p class="kind">Application web</p>
@@ -282,7 +305,7 @@
           <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/recettes/" target="_blank" rel="noopener">Ouvrir le cahier</a></div>
         </div>
       </article>
-      <article class="case flip" id="cabinet-des-essences">
+      <article class="case" id="cabinet-des-essences">
         <figure class="shot"><a href="https://joelbroutin.fr/cabinet-des-essences/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/cabinet-des-essences.jpg" alt="Le Cabinet des Essences : catalogue de parfums filtré par famille olfactive" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
           <p class="kind">Application web</p>
@@ -293,7 +316,7 @@
           <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/cabinet-des-essences/" target="_blank" rel="noopener">Explorer l'atlas</a></div>
         </div>
       </article>
-      <article class="case" id="brulerie">
+      <article class="case flip" id="brulerie">
         <figure class="shot"><a href="https://joelbroutin.fr/brulerie-du-phare/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/brulerie.jpg" alt="Brûlerie du Phare : page d&#x27;accueil de la boutique de café" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">E-commerce</p>
@@ -304,7 +327,7 @@
             <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/brulerie-du-phare/" target="_blank" rel="noopener">Voir la boutique</a><a class="link-arrow" href="https://github.com/joelbroutin/brulerie-du-phare" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="maison-ecume">
+      <article class="case" id="maison-ecume">
         <figure class="shot"><a href="https://joelbroutin.fr/maison-ecume/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/maison-ecume.jpg" alt="Maison Écume : couverture du cahier de marque avec l&#x27;emblème de houle" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">Identité visuelle</p>
@@ -315,7 +338,7 @@
             <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/maison-ecume/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/maison-ecume" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="tee-lab">
+      <article class="case flip" id="tee-lab">
         <figure class="shot"><a href="https://joelbroutin.fr/tee-lab/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/tee-lab.jpg" alt="Tee Lab : choix du style et aperçu du visuel sur le tee-shirt" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">Design &amp; impression</p>
@@ -326,7 +349,7 @@
             <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/tee-lab/" target="_blank" rel="noopener">Voir le site</a><a class="link-arrow" href="https://github.com/joelbroutin/tee-lab" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="guichet">
+      <article class="case" id="guichet">
         <figure class="shot"><a href="https://github.com/joelbroutin/guichet" target="_blank" rel="noopener" tabindex="-1"><img src="Images/guichet.jpg" alt="Guichet : trois offres avec le choix de la passerelle de paiement" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">Paiement en ligne</p>
@@ -337,7 +360,7 @@
             <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/guichet" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="presse">
+      <article class="case flip" id="presse">
         <figure class="shot"><a href="https://github.com/joelbroutin/presse" target="_blank" rel="noopener" tabindex="-1"><img src="Images/presse.jpg" alt="Presse : générateur de gabarits de sites PHP" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">Générateur de sites</p>
@@ -348,7 +371,7 @@
             <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/presse" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case flip" id="lignee-jardin">
+      <article class="case" id="lignee-jardin">
         <figure class="shot"><a href="https://github.com/joelbroutin/lignee-jardin" target="_blank" rel="noopener" tabindex="-1"><img src="Images/lignee-jardin.jpg" alt="Lignée Jardin : plan du jardin avec les planches, la serre et un pommier" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">Application mobile</p>
@@ -359,7 +382,7 @@
             <div class="actions"><a class="link-arrow" href="https://github.com/joelbroutin/lignee-jardin" target="_blank" rel="noopener">Code source</a></div>
         </div>
       </article>
-      <article class="case" id="electromenager">
+      <article class="case flip" id="electromenager">
         <figure class="shot"><a href="https://joelbroutin.fr/maquette-360/" target="_blank" rel="noopener" tabindex="-1"><img src="Images/maquette-360.jpg" alt="Maquette d&#x27;appli électroménager : accueil et fiche d&#x27;un four avec sa garantie" loading="lazy" width="1600" height="900"></a></figure>
         <div class="case-body">
             <p class="kind">Application mobile</p>
@@ -370,7 +393,7 @@
             <div class="actions"><a class="btn btn-small" href="https://joelbroutin.fr/maquette-360/" target="_blank" rel="noopener">Tester la maquette</a></div>
         </div>
       </article>
-      <article class="case flip" id="devshelf">
+      <article class="case" id="devshelf">
         <figure class="shot"><img src="https://raw.githubusercontent.com/joelbroutin/devshelf/master/screenshot.png" alt="Capture d&#x27;écran de DevShelf" loading="lazy"></figure>
         <div class="case-body">
             <p class="kind">Application web</p>
@@ -457,7 +480,7 @@
       </header>
       <div class="stack">
           <div><h3>Sites &amp; interfaces</h3><ul><li>HTML / CSS</li><li>JavaScript</li><li>React</li><li>Tailwind</li><li>WordPress</li><li>Flutter</li></ul></div>
-          <div><h3>Back-end &amp; données</h3><ul><li>PHP</li><li>Python</li><li>Rust</li><li>Node.js</li><li>MySQL / SQLite</li></ul></div>
+          <div><h3>Back-end &amp; données</h3><ul><li>PHP</li><li>Python</li><li>Rust</li><li>Node.js</li><li>MySQL / SQLite</li><li>Solidity / Web3</li></ul></div>
           <div><h3>Serveurs &amp; outils</h3><ul><li>Linux</li><li>Docker</li><li>Cloudflare</li><li>Git / GitHub</li><li>CI/CD</li><li>Bash</li></ul></div>
       </div>
     </section>
